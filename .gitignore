@@ -1,0 +1,36 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter / IDE metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw & large tabular artifacts (keep only small curated tables/figures if desired)
+data/raw/*.csv
+data/raw/*.xlsx
+data/interim/*.json
+data/processed/*.csv
+*.parquet
+
+# Heavy serialized models / checkpoints
+models/*.h5
+models/*.keras
+models/*.pt
+models/*.pth
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Optional: uncomment if you prefer not to track generated plots/tables
+# outputs/figures/*.png
+# outputs/tables/*.csv

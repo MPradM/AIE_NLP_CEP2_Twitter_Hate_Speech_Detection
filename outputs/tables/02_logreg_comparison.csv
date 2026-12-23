@@ -1,0 +1,4 @@
+model,accuracy,precision_1,recall_1,f1_1
+Baseline_LogReg (test),0.9507,0.913,0.3281,0.4828
+Balanced_LogReg (test),0.9235,0.4726,0.7902,0.5915
+Tuned_Balanced_LogReg (test),0.9241,0.4752,0.7902,0.5935
